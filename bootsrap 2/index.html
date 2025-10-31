@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top">
+        <a class="navbar-brand" href="#">
+            <img class="img-fluid"
+            src="./images-20251010T201015Z-1-001/images/icons8-butterfly-50.png"
+            width="30" height="30">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Who</a>
+                </li>
+                <li class="navbar-item">
+                    <a class="nav-link" href="#divWhat">WHAT</a>
+                </li>
+                <li class="navbar-item">
+                    <a class="nav-link" href="#divWhere">WHERE</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="modal" id="myModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Watching movies</h3>
+                    <h5>My favurite movie</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-sm-4">
+                                <img src="./images-20251010T201015Z-1-001/images/GOJO.jpg"
+                                class="img-fluid" height="100px">
+                            </div>
+                            <div class="col-sm-8">
+                                <span>
+                                    The main character of Jujutsu Kaisen is Yuji Itadori, a high school student who becomes the vessel for the powerful Cursed Spirit Ryomen Sukuna. He joins a team of Jujutsu Sorcerers to find and consume all of Sukuna's fingers to ultimately bring about his own execution and end the threat of the King of Curses
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-primary" data-dismiss="modal">close</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal" id="myModal2">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-fluid bg-1 text-center">
+        <h3 class="margin">WHO IS THE MAIN CHARACTER</h3>
+        <img src="./images-20251010T201015Z-1-001/images/SUKUNA.jpg"
+        class="img-fluid runded-circle margin"
+        style="display: inline;"
+        alt="adventurer" width="350" height="450">
+        <br>
+
+        <a href="#" class="btn btn-outline-secndary" data-toggle="modal" data-target="#myModal2">
+            <span class="search"></span>click me
+        </a>
+    </div>
+
+    <div class="container-fluid bg-4 text-center" id="diwhat">
+        <h3 class="margin">WHAT IS MY FAVOURITE MOVIE?</h3>
+        <p>The story follows high school student Yuji Itadori as he joins a secret organization of Jujutsu Sorcerers in order to kill a powerful Curse named Ryomen Sukuna, to whom Yuji becomes the host.</p>
+           <a href="#" class="btn btn-outline-secndary" data-toggle="modal" data-target="#myModal">
+               <span class="search"></span>Click me
+           </a>
+    </div>
+
+    <div class="container-fluid bg-3 text-center" id="divWhere">
+        <h3 class="margin">WHERE TO FIND THE MOVIE</h3>
+        <br>
+        <div class="row">
+            <div class="col-sm-4 imgDiv">
+                <p>You can find the anime Jujutsu Kaisen (JJK) on streaming services like Crunchyroll, Netflix, Hulu, and Disney+. It is also available for purchase on platforms like Amazon Prime Video and Apple TV. Some services offer a free, ad-supported option, with
+                </p>
+                <img src="./images-20251010T201015Z-1-001/images/SUKUNA.jpg" 
+                height="300px"
+                class="img--respnsive margin gallery" 
+                alt="Hiking">
+            </div>
+
+            <div class="col-sm-4 imgDiv">
+                <p>You can find the anime Jujutsu Kaisen (JJK) on streaming services like Crunchyroll, Netflix, Hulu, and Disney+. It is also available for purchase on platforms like Amazon Prime Video and Apple TV. Some services offer a free, ad-supported option, with</p>
+                <img src="./images-20251010T201015Z-1-001/images/RYMEN SUKUNA.jpg"
+                height="300px"
+                class="img-responsive margin gallery"
+                alt="Fostering kittens">
+            </div>
+
+            <div class="col-sm-4 imgDiv">
+                <p>You can find the anime Jujutsu Kaisen (JJK) on streaming services like Crunchyroll, Netflix, Hulu, and Disney+. It is also available for purchase on platforms like Amazon Prime Video and Apple TV. Some services offer a free, ad-supported option, with</p>
+                <img src="./images-20251010T201015Z-1-001/images/SATORU GOJO.jpg"
+                height="300px"
+                class="img-responsive margin gallery"
+                alt="Music">
+            </div>
+        </div>
+    </div>
+
+    <footer class="container-fluid bg-4 text-center">
+        <p>Webpage Made by <span id="fotername">khalid</span></p>
+    </footer>
+    
+</body>
+</html>
